@@ -1,4 +1,4 @@
-A Human-Centered Approach to the Open Orders App 🌟
+A Human-Centered Approach to the Open Orders App 
 Hello! My name is Harshit Dubey, and I'm excited to share this project with you. This app, built with Flutter, showcases my approach to building robust, clean, and user-friendly mobile applications. The core of this project is an "Open Orders" screen, designed to be intuitive and functional for users needing to track their trading activity.
 
 What's Inside?
